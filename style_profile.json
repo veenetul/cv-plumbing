@@ -1,0 +1,22 @@
+{
+  "buzzwords": {
+    "en": ["passionate", "dynamic", "results-driven", "hard-working",
+           "team player", "self-starter", "detail-oriented",
+           "think outside the box", "go-getter", "seasoned"],
+    "fi": ["innokas", "tiimipelaaja", "itseohjautuva", "ahkera",
+           "joustava", "monipuolinen osaaja", "tuloshakuinen",
+           "pitkälle kehittynyt", "oma-aloitteinen"]
+  },
+  "letter_generic_phrases": {
+    "en": ["i am writing to express", "thank you for considering",
+           "i believe i would be a great fit"],
+    "fi": ["kirjoitan hakeakseni", "minulla on vahva", "uskon, että",
+           "toivoisin mahdollisuutta", "kiitos jo etukäteen",
+           "olisi kunnia"]
+  },
+  "letter_company_min_mentions": 2,
+  "main_chars_per_line": 62,
+  "sidebar_chars_per_line": 30,
+  "line_cm": 0.44,
+  "heading_cm": 0.85
+}

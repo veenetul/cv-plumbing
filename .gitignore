@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+
+# masters are build artifacts (uv run build_master.py)
+master_cv.docx
+master_letter.docx
+
+# generated documents stay local
+exports/
+*.docx
+
+Thumbs.db
+.DS_Store
